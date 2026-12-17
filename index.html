@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Say Cheese · Melted Cheese Kitchen · Al Obour</title>
+  <meta name="description" content="Say Cheese — melted cheese kitchen in Al Obour. Gourmet burgers, cheese skillets, pastas and sandwiches. View our menu, order on WhatsApp, get directions.">
+  <meta name="theme-color" content="#FFC20E">
+  <meta property="og:title" content="Say Cheese · Melted Cheese Kitchen">
+  <meta property="og:description" content="Your cheese cravings, all in one place. View the menu and order on WhatsApp.">
+  <meta property="og:image" content="https://nermeen-kamal1.github.io/say-cheese/img/og-image.jpg">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Cairo:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM13 4h5.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H13z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M6.5 8h2M6.5 11h2M15.5 8h2M15.5 11h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3.5 20.5l1.2-4.1A8.5 8.5 0 1 1 8 19.6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.6c.2-.5.5-.6.8-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.7l-.5.6c.6 1.2 1.5 2.1 2.7 2.7l.6-.5c.2-.2.5-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.6.8-.8.4-2 .5-3.8-.6a9 9 0 0 1-3-3c-1.1-1.8-1-3-.5-4.1z" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.2l1.4 4.1-1.9 1.3a11 11 0 0 0 6.8 6.8l1.3-1.9 4.1 1.4v2.2a2.1 2.1 0 0 1-2.3 2.1C10.4 18.9 5.1 13.6 4.5 5.8a2.1 2.1 0 0 1 2.1-2.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24"><path d="M20 4L3.5 11.2l7 2.3 2.3 7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <a href="#top" class="brand" aria-label="Say Cheese home">
+      <img src="img/logo.jpg" alt="" width="44" height="44">
+      <span>Say Cheese</span>
+    </a>
+    <a class="pill pill--dark" href="https://wa.me/201043466057" target="_blank" rel="noopener">
+      <svg><use href="#i-whatsapp"/></svg> Order
+    </a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="drip" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="eyebrow reveal">Melted Cheese Kitchen · Al Obour</p>
+        <h1 class="reveal">Your cheese cravings, <em>all in one place.</em></h1>
+        <p class="hero__ar reveal" lang="ar" dir="rtl">كل اللي نفسك فيه من الجبنة… في مكان واحد</p>
+
+        <div class="hero__cta reveal">
+          <a class="btn btn--primary btn--xl" href="menu.pdf" target="_blank" rel="noopener">
+            <svg><use href="#i-menu"/></svg>
+            <span>View Menu</span>
+            <svg class="btn__arrow"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="https://wa.me/201043466057" target="_blank" rel="noopener">
+            <svg><use href="#i-whatsapp"/></svg> Order on WhatsApp
+          </a>
+        </div>
+
+        <figure class="hero__art reveal">
+          <img src="img/burgers.jpg" alt="Five gourmet Say Cheese burgers dripping with melted cheese" width="880" height="500">
+          <figcaption class="badge">
+            <img src="img/logo.jpg" alt="Say Cheese logo" width="84" height="84">
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- QUICK ACTIONS -->
+    <nav class="quick" aria-label="Quick links">
+      <a class="quick__item reveal" href="menu.pdf" target="_blank" rel="noopener"><span><svg><use href="#i-menu"/></svg></span>Menu</a>
+      <a class="quick__item reveal" href="https://wa.me/201043466057" target="_blank" rel="noopener"><span><svg><use href="#i-whatsapp"/></svg></span>WhatsApp</a>
+      <a class="quick__item reveal" href="https://www.google.com/maps/dir/?api=1&amp;destination=Say%20Cheese%20Al%20Obour%2C%206FJ4%2BPC2%2C%20Obour%2C%20Egypt" target="_blank" rel="noopener"><span><svg><use href="#i-nav"/></svg></span>Directions</a>
+      <a class="quick__item reveal" href="https://share.google/DZAgUDoqf73IMD55N" target="_blank" rel="noopener"><span><svg><use href="#i-star"/></svg></span>Reviews</a>
+    </nav>
+
+    <!-- SIGNATURE DISHES -->
+    <section class="section" id="signatures">
+      <div class="section__head reveal">
+        <p class="eyebrow">Signature dishes</p>
+        <h2>Built for the <em>cheese pull.</em></h2>
+      </div>
+      <div class="dishes">
+        <article class="dish reveal">
+          <div class="dish__img"><img src="img/burger-melted.jpg" alt="Say Cheese Melted Burger" loading="lazy"></div>
+          <div class="dish__body"><h3>Say Cheese Melted Burger</h3><p>Beef patty, American cheese, fried mozzarella, fresh mushrooms, cheese sauce.</p><span class="price">250 <small>EGP</small></span></div>
+        </article>
+        <article class="dish reveal">
+          <div class="dish__img"><img src="img/skillet.jpg" alt="Surf and Turf cheese skillet" loading="lazy"></div>
+          <div class="dish__body"><h3>Surf &amp; Turf Skillet</h3><p>Shrimp and beef bacon under bubbling cheddar &amp; mozzarella, with garlic bread.</p><span class="price">250 <small>EGP</small></span></div>
+        </article>
+        <article class="dish reveal">
+          <div class="dish__img"><img src="img/pasta.jpg" alt="Crispy Chicken Mac and Cheese" loading="lazy" style="object-position:50% 85%"></div>
+          <div class="dish__body"><h3>Crispy Chicken Mac &amp; Cheese</h3><p>Elbow macaroni in rich cheddar sauce, topped with crispy chicken &amp; buffalo sauce.</p><span class="price">160 <small>EGP</small></span></div>
+        </article>
+        <article class="dish reveal">
+          <div class="dish__img"><img src="img/burger-bacon.jpg" alt="Super Mix Burger" loading="lazy"></div>
+          <div class="dish__body"><h3>Super Mix Burger</h3><p>Beef burger topped with crispy chicken strips, beef bacon, smoked turkey &amp; cheese.</p><span class="price">250 <small>EGP</small></span></div>
+        </article>
+        <article class="dish reveal">
+          <div class="dish__img"><img src="img/club-plate.jpg" alt="Club Sandwich with fries" loading="lazy"></div>
+          <div class="dish__body"><h3>Club Sandwich</h3><p>Smoked turkey, roast beef, cheddar, egg, lettuce &amp; tomato on buttered herb toast.</p><span class="price">155 <small>EGP</small></span></div>
+        </article>
+        <article class="dish reveal">
+          <div class="dish__img"><img src="img/sandwich-sub.jpg" alt="Crispy Chicken Sandwich" loading="lazy"></div>
+          <div class="dish__body"><h3>Crispy Chicken Sandwich</h3><p>Crispy chicken strips, smoked salami, American cheddar, lettuce &amp; smoky sauce.</p><span class="price">150 <small>EGP</small></span></div>
+        </article>
+      </div>
+      <p class="hint">Swipe for more →</p>
+    </section>
+
+    <!-- CRAVINGS BAND -->
+    <section class="band reveal" aria-label="Your cheese cravings all in one place">
+      <img src="img/cravings.jpg" alt="Your cheese cravings all in one place" loading="lazy">
+    </section>
+
+    <!-- OFFERS -->
+    <section class="section" id="offers">
+      <div class="section__head reveal">
+        <p class="eyebrow">Share the cheese</p>
+        <h2>Specials &amp; combos</h2>
+      </div>
+      <div class="offers">
+        <article class="offer offer--feature reveal">
+          <span class="tag">For 4 friends</span>
+          <h3>Friends Feast Combo</h3>
+          <p>2 beef burgers with buffalo sauce + 2 country chicken sandwiches with smoky sauce, crispy fries and 4 soft drinks.</p>
+          <div class="offer__foot"><span class="price price--big">530 <small>EGP</small></span>
+            <a class="btn btn--dark btn--sm" href="https://wa.me/201043466057?text=Hi%20Say%20Cheese!%20I%27d%20like%20to%20order%20the%20Friends%20Feast%20Combo." target="_blank" rel="noopener">Order <svg class="btn__arrow"><use href="#i-arrow"/></svg></a></div>
+        </article>
+        <article class="offer reveal">
+          <span class="tag tag--soft">Kids</span>
+          <h3>Kids Meals</h3>
+          <p>Kid-size beef burger, crispy chicken mac &amp; cheese or country chicken sandwich.</p>
+          <span class="price">from 115 <small>EGP</small></span>
+        </article>
+        <article class="offer reveal">
+          <span class="tag tag--soft">Breakfast</span>
+          <h3>Signature Breakfast</h3>
+          <p>Butter-cooked eggs, smoked turkey, parmesan &amp; hot cheddar sauce with toast.</p>
+          <span class="price">130 <small>EGP</small></span>
+        </article>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="section" id="visit">
+      <div class="section__head reveal">
+        <p class="eyebrow">Visit us</p>
+        <h2>Come say cheese.</h2>
+      </div>
+      <div class="visit reveal">
+        <div class="map">
+          <iframe title="Map showing Say Cheese Al Obour" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=6FJ4%2BPC2%2C%20Obour%2C%20Al-Qalyubia%20Governorate%2C%20Egypt&amp;z=16&amp;output=embed"></iframe>
+        </div>
+        <div class="visit__info">
+          <p class="addr"><svg><use href="#i-pin"/></svg><span><strong>Say Cheese Al Obour</strong><br>6FJ4+PC2, Obour, Al-Qalyubia Governorate 6360223, Egypt</span></p>
+          <p class="addr addr--ar" lang="ar" dir="rtl">مول C3 العبور – أمام حلب الشهباء مباشرة</p>
+          <div class="visit__btns">
+            <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Say%20Cheese%20Al%20Obour%2C%206FJ4%2BPC2%2C%20Obour%2C%20Egypt" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg> Get directions</a>
+            <a class="btn btn--ghost" href="tel:+201043466057"><svg><use href="#i-phone"/></svg> Call 0104 346 6057</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL -->
+    <section class="section section--social" id="follow">
+      <div class="section__head reveal">
+        <p class="eyebrow">Stay melty</p>
+        <h2>Follow &amp; review us</h2>
+      </div>
+      <div class="social">
+        <a class="social__btn social__btn--ig reveal" href="https://www.instagram.com/saycheese.c3?cnvx=enJzd3dhbzluYnE0" target="_blank" rel="noopener"><svg><use href="#i-instagram"/></svg><span>Instagram<small>@saycheese.c3</small></span></a>
+        <a class="social__btn social__btn--fb reveal" href="https://www.facebook.com/share/1CaiMbAdEC/" target="_blank" rel="noopener"><svg><use href="#i-facebook"/></svg><span>Facebook<small>Say Cheese</small></span></a>
+        <a class="social__btn social__btn--wa reveal" href="https://wa.me/201043466057" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg><span>WhatsApp<small>0104 346 6057</small></span></a>
+        <a class="social__btn social__btn--g reveal" href="https://share.google/DZAgUDoqf73IMD55N" target="_blank" rel="noopener"><svg><use href="#i-star"/></svg><span>Google Reviews<small>Loved it? Leave us 5 ★</small></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="img/logo.jpg" alt="Say Cheese" width="72" height="72" loading="lazy">
+    <p>Say Cheese · Melted Cheese Kitchen<br>C3 Mall, Al Obour</p>
+    <p class="footer__small">© <span id="year">2026</span> Say Cheese</p>
+  </footer>
+
+  <!-- sticky mobile action bar -->
+  <div class="dock" role="navigation" aria-label="Main actions">
+    <a class="btn btn--primary" href="menu.pdf" target="_blank" rel="noopener"><svg><use href="#i-menu"/></svg> View Menu</a>
+    <a class="dock__icon" href="https://wa.me/201043466057" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-whatsapp"/></svg></a>
+    <a class="dock__icon" href="https://www.google.com/maps/dir/?api=1&amp;destination=Say%20Cheese%20Al%20Obour%2C%206FJ4%2BPC2%2C%20Obour%2C%20Egypt" target="_blank" rel="noopener" aria-label="Directions"><svg><use href="#i-nav"/></svg></a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
