@@ -287,3 +287,6 @@ em { font-style: normal; color: var(--cheese-deep); }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.see-all { margin-top: 18px; width: 100%; }
+@media (min-width: 720px) { .see-all { width: auto; } }
