@@ -100,28 +100,51 @@ em { font-style: normal; color: var(--cheese-deep); }
     var(--cream);
   overflow: hidden;
 }
-.drip { /* melted-cheese edge: a cheese band with slowly oozing drips */
-  position: absolute; inset: 0 0 auto 0; height: 9px; pointer-events: none;
-  background: linear-gradient(#FFC20E, #FFB800);
-  box-shadow: 0 2px 0 rgba(245, 160, 0, .35);
+.drip { /* melted cheese: wavy band + soft glossy drips */
+  position: absolute; inset: 0 0 auto 0; height: 64px; pointer-events: none; z-index: 1;
 }
-.drip i {
-  position: absolute; top: 6px; left: var(--x); width: var(--w); height: var(--h);
-  background: linear-gradient(90deg, #FFB000, #FFC20E 35%, #FFD24A 60%, #FFB800);
-  border-radius: 0 0 999px 999px;
-  transform-origin: 50% 0;
-  animation: ooze var(--t) ease-in-out var(--dl) infinite;
-  will-change: transform;
+.drip__band { position: absolute; top: 0; left: 0; width: 100%; height: 18px; display: block; z-index: 2; }
+.d { position: absolute; top: 9px; left: var(--x); width: var(--w); z-index: 1; }
+.d__neck, .d__bulb { display: block; will-change: transform; animation-duration: var(--t); animation-delay: var(--dl);
+  animation-timing-function: cubic-bezier(.45, 0, .35, 1); animation-iteration-count: infinite; }
+.d__neck {
+  width: 100%; height: var(--h); transform-origin: 50% 0;
+  background: linear-gradient(90deg, #EFA000, #FFC20E 28%, #FFE27A 50%, #FFC20E 72%, #EFA000);
+  animation-name: neck;
 }
-.drip i::before { /* soft neck where the drip meets the band */
-  content: ""; position: absolute; top: -4px; left: -5px; right: -5px; height: 8px;
-  background: radial-gradient(60% 100% at 50% 0, #FFC20E 70%, transparent 72%);
+.d__bulb { /* the round, heavy tip of the drip */
+  position: absolute; left: 50%; top: calc(var(--h) - var(--w) * .45);
+  width: calc(var(--w) + 5px); height: calc(var(--w) + 7px); margin-left: calc((var(--w) + 5px) / -2);
+  border-radius: 50% 50% 50% 50% / 42% 42% 58% 58%;
+  background: radial-gradient(circle at 34% 32%, #FFF6C4 0 10%, #FFD84D 28%, #FFC20E 58%, #EB9C00 100%);
+  box-shadow: inset -1px -2px 0 rgba(170, 100, 0, .25);
+  animation-name: bulb;
 }
-@keyframes ooze {
-  0%, 100% { transform: scaleY(1); }
-  45% { transform: scaleY(1.32) scaleX(.94); }
-  70% { transform: scaleY(1.12) scaleX(.98); }
+@keyframes neck { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.45); } }
+@keyframes bulb {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  50% { transform: translateY(calc(var(--h) * .45)) scale(.96, 1.06); }
 }
+
+/* Say Cheese character: strolls along the cheese, chomping, every ~30s */
+.pac {
+  position: absolute; z-index: 3; top: 6px; left: 0; width: 34px; height: 34px; pointer-events: none;
+  animation: pac-walk 32s linear 2s infinite; transform: translateX(-60px);
+  filter: drop-shadow(0 3px 2px rgba(120, 70, 0, .25));
+}
+.pac svg { width: 100%; height: 100%; overflow: visible; animation: pac-bob .9s ease-in-out infinite; }
+.pac__top, .pac__bot { transform-box: view-box; transform-origin: 50% 50%; animation: .45s ease-in-out infinite alternate; }
+.pac__top { animation-name: chomp-top; }
+.pac__bot { animation-name: chomp-bot; }
+@keyframes pac-walk {
+  0% { transform: translateX(-60px); }
+  62% { transform: translateX(calc(100vw + 20px)); }
+  100% { transform: translateX(calc(100vw + 20px)); }
+}
+@keyframes pac-bob { 50% { transform: translateY(-2px); } }
+@keyframes chomp-top { from { transform: rotate(-26deg); } to { transform: rotate(-3deg); } }
+@keyframes chomp-bot { from { transform: rotate(26deg); } to { transform: rotate(3deg); } }
+
 .hero__inner { max-width: 1080px; margin: 0 auto; display: grid; gap: 14px; }
 .eyebrow {
   margin: 0; font-weight: 700; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft);
@@ -305,7 +328,8 @@ em { font-style: normal; color: var(--cheese-deep); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .drip i { animation: none !important; }
+  .d__neck, .d__bulb { animation: none !important; }
+  .pac { display: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
@@ -315,4 +339,4 @@ em { font-style: normal; color: var(--cheese-deep); }
 
 .band { border-radius: 0; }
 @media (min-width: 720px) { .band { border-radius: 32px; min-height: 380px; } .band__txt { padding: 40px; } }
-@media (max-width: 560px) { .drip i:nth-child(3n+2) { display: none; } }
+@media (max-width: 560px) { .d:nth-child(3n+2) { display: none; } }
