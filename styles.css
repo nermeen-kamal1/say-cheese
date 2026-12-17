@@ -93,57 +93,41 @@ em { font-style: normal; color: var(--cheese-deep); }
 /* ---------- hero ---------- */
 .hero {
   position: relative;
-  padding: 58px 18px 28px;
+  padding: 72px 18px 28px;
   background:
     radial-gradient(120% 70% at 100% 0%, rgba(255, 194, 14, .45), transparent 60%),
     radial-gradient(80% 50% at 0% 30%, rgba(255, 210, 63, .35), transparent 70%),
     var(--cream);
   overflow: hidden;
 }
-.drip { /* melted cheese: wavy band + soft glossy drips */
-  position: absolute; inset: 0 0 auto 0; height: 64px; pointer-events: none; z-index: 1;
+.drip { /* melted cheese: wavy band + bold one-piece drips that slowly stretch */
+  position: absolute; inset: 0 0 auto 0; height: 70px; pointer-events: none; z-index: 1;
 }
-.drip__band { position: absolute; top: 0; left: 0; width: 100%; height: 18px; display: block; z-index: 2; }
-.d { position: absolute; top: 9px; left: var(--x); width: var(--w); z-index: 1; }
-.d__neck, .d__bulb { display: block; will-change: transform; animation-duration: var(--t); animation-delay: var(--dl);
-  animation-timing-function: cubic-bezier(.45, 0, .35, 1); animation-iteration-count: infinite; }
-.d__neck {
-  width: 100%; height: var(--h); transform-origin: 50% 0;
-  background: linear-gradient(90deg, #EFA000, #FFC20E 28%, #FFE27A 50%, #FFC20E 72%, #EFA000);
-  animation-name: neck;
+.drip__band { position: absolute; top: 0; left: 0; width: 100%; height: 22px; display: block; z-index: 2;
+  filter: drop-shadow(0 1px 0 rgba(200, 120, 0, .25)); }
+.d {
+  position: absolute; top: 13px; left: var(--x); z-index: 1; overflow: visible;
+  transform-origin: 50% 0; will-change: transform;
+  animation: drip-stretch var(--t) cubic-bezier(.45, 0, .4, 1) var(--dl) infinite;
 }
-.d__bulb { /* the round, heavy tip of the drip */
-  position: absolute; left: 50%; top: calc(var(--h) - var(--w) * .45);
-  width: calc(var(--w) + 5px); height: calc(var(--w) + 7px); margin-left: calc((var(--w) + 5px) / -2);
-  border-radius: 50% 50% 50% 50% / 42% 42% 58% 58%;
-  background: radial-gradient(circle at 34% 32%, #FFF6C4 0 10%, #FFD84D 28%, #FFC20E 58%, #EB9C00 100%);
-  box-shadow: inset -1px -2px 0 rgba(170, 100, 0, .25);
-  animation-name: bulb;
-}
-@keyframes neck { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.45); } }
-@keyframes bulb {
-  0%, 100% { transform: translateY(0) scale(1, 1); }
-  50% { transform: translateY(calc(var(--h) * .45)) scale(.96, 1.06); }
+@keyframes drip-stretch {
+  0%, 100% { transform: scaleY(1); }
+  55% { transform: scaleY(1.18); }
 }
 
-/* Say Cheese character: strolls along the cheese, chomping, every ~30s */
+/* Say Cheese character (from the logo): walks along the cheese, chomping */
 .pac {
-  position: absolute; z-index: 3; top: 6px; left: 0; width: 34px; height: 34px; pointer-events: none;
-  animation: pac-walk 32s linear 2s infinite; transform: translateX(-60px);
-  filter: drop-shadow(0 3px 2px rgba(120, 70, 0, .25));
+  position: absolute; z-index: 3; top: 2px; left: 0; width: 44px; height: 44px; pointer-events: none;
+  animation: pac-walk 26s linear -7s infinite;
 }
-.pac svg { width: 100%; height: 100%; overflow: visible; animation: pac-bob .9s ease-in-out infinite; }
-.pac__top, .pac__bot { transform-box: view-box; transform-origin: 50% 50%; animation: .45s ease-in-out infinite alternate; }
-.pac__top { animation-name: chomp-top; }
-.pac__bot { animation-name: chomp-bot; }
+.pac svg { width: 100%; height: 100%; display: block; animation: pac-bob .8s ease-in-out infinite; }
+.pac__bot { transform-box: view-box; transform-origin: 50% 50%; animation: chomp .4s ease-in-out infinite alternate; }
 @keyframes pac-walk {
-  0% { transform: translateX(-60px); }
-  62% { transform: translateX(calc(100vw + 20px)); }
-  100% { transform: translateX(calc(100vw + 20px)); }
+  from { transform: translateX(-50px); }
+  to { transform: translateX(calc(100vw + 10px)); }
 }
 @keyframes pac-bob { 50% { transform: translateY(-2px); } }
-@keyframes chomp-top { from { transform: rotate(-26deg); } to { transform: rotate(-3deg); } }
-@keyframes chomp-bot { from { transform: rotate(26deg); } to { transform: rotate(3deg); } }
+@keyframes chomp { from { transform: rotate(0deg); } to { transform: rotate(-30deg); } }
 
 .hero__inner { max-width: 1080px; margin: 0 auto; display: grid; gap: 14px; }
 .eyebrow {
@@ -328,8 +312,8 @@ em { font-style: normal; color: var(--cheese-deep); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .d__neck, .d__bulb { animation: none !important; }
-  .pac { display: none; }
+  .d { animation: none !important; }
+  .pac { transform: translateX(calc(100vw - 80px)); }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
