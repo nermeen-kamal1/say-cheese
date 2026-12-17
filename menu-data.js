@@ -42,7 +42,7 @@ window.SC_MENU = [
         desc: "Smoked turkey, salami and beef bacon in hot cheddar sauce and melted mozzarella.", ing: ["Smoked turkey", "Salami", "Beef bacon", "Cheddar sauce", "Mozzarella", "Mushrooms", "Jalapeño"] },
       { id: "grilled-chicken-skillet", en: "Grilled Chicken Skillet", ar: "طاسة جريل تشيكن", price: 170, img: "u:1767065583952-e932c354bca6",
         desc: "Seasoned grilled chicken breast in hot cheddar sauce and melted mozzarella.", ing: ["Grilled chicken", "Cheddar sauce", "Mozzarella", "Mushrooms", "Bell peppers", "Jalapeño", "Olives"] },
-      { id: "surf-turf", en: "Surf & Turf Skillet", ar: "طاسة سيرف آند تيرف", price: 250, img: "img/skillet.jpg", tags: ["signature"],
+      { id: "surf-turf", en: "Surf & Turf Skillet", ar: "طاسة سيرف آند تيرف", price: 250, img: "u:1627296640646-d1e118f86447", tags: ["signature"],
         desc: "Seasoned shrimp with beef bacon in hot cheddar sauce and melted mozzarella.", ing: ["Shrimp", "Beef bacon", "Cheddar sauce", "Mozzarella", "Mushrooms", "Jalapeño", "Olives"] },
     ],
   },

@@ -93,17 +93,34 @@ em { font-style: normal; color: var(--cheese-deep); }
 /* ---------- hero ---------- */
 .hero {
   position: relative;
-  padding: 36px 18px 28px;
+  padding: 58px 18px 28px;
   background:
     radial-gradient(120% 70% at 100% 0%, rgba(255, 194, 14, .45), transparent 60%),
     radial-gradient(80% 50% at 0% 30%, rgba(255, 210, 63, .35), transparent 70%),
     var(--cream);
   overflow: hidden;
 }
-.drip { /* melted-cheese edge */
-  position: absolute; inset: 0 0 auto 0; height: 34px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 34' preserveAspectRatio='none'%3E%3Cpath fill='%23FFC20E' d='M0 0h240v8c-6 0-8 4-8 9 0 4-3 6-6 6s-5-2-5-6c0-5-3-9-9-9-7 0-8 6-8 14 0 6-3 9-7 9s-7-3-7-9c0-8-3-14-10-14-8 0-9 4-9 8s-3 6-6 6-6-2-6-6-2-8-10-8c-7 0-9 5-9 11 0 5-3 8-7 8s-7-3-7-8c0-7-3-11-11-11-6 0-8 3-8 7s-2 6-5 6-5-2-5-6c0-5-3-7-8-7H0z'/%3E%3C/svg%3E") 0 0 / 240px 34px repeat-x;
-  filter: drop-shadow(0 3px 0 rgba(245, 160, 0, .35));
+.drip { /* melted-cheese edge: a cheese band with slowly oozing drips */
+  position: absolute; inset: 0 0 auto 0; height: 9px; pointer-events: none;
+  background: linear-gradient(#FFC20E, #FFB800);
+  box-shadow: 0 2px 0 rgba(245, 160, 0, .35);
+}
+.drip i {
+  position: absolute; top: 6px; left: var(--x); width: var(--w); height: var(--h);
+  background: linear-gradient(90deg, #FFB000, #FFC20E 35%, #FFD24A 60%, #FFB800);
+  border-radius: 0 0 999px 999px;
+  transform-origin: 50% 0;
+  animation: ooze var(--t) ease-in-out var(--dl) infinite;
+  will-change: transform;
+}
+.drip i::before { /* soft neck where the drip meets the band */
+  content: ""; position: absolute; top: -4px; left: -5px; right: -5px; height: 8px;
+  background: radial-gradient(60% 100% at 50% 0, #FFC20E 70%, transparent 72%);
+}
+@keyframes ooze {
+  0%, 100% { transform: scaleY(1); }
+  45% { transform: scaleY(1.32) scaleX(.94); }
+  70% { transform: scaleY(1.12) scaleX(.98); }
 }
 .hero__inner { max-width: 1080px; margin: 0 auto; display: grid; gap: 14px; }
 .eyebrow {
@@ -163,7 +180,7 @@ em { font-style: normal; color: var(--cheese-deep); }
 }
 .dishes::-webkit-scrollbar { display: none; }
 .dish {
-  scroll-snap-align: start;
+  scroll-snap-align: start; text-decoration: none; color: inherit;
   background: var(--white); border-radius: var(--radius); overflow: hidden;
   box-shadow: var(--shadow); display: flex; flex-direction: column;
   transition: transform .3s cubic-bezier(.2, .8, .2, 1), box-shadow .3s;
@@ -178,11 +195,15 @@ em { font-style: normal; color: var(--cheese-deep); }
 
 /* cravings band */
 .band {
-  margin: 44px auto 0; max-width: 1080px;
-  background: var(--char); border-radius: 0; padding: 24px 16px;
-  display: grid; place-items: center;
+  position: relative; overflow: hidden; isolation: isolate;
+  margin: 44px auto 0; max-width: 1080px; min-height: 320px;
+  background: var(--char); display: grid; align-items: end;
 }
-.band img { width: min(420px, 90%); height: auto; }
+.band img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.band::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(14, 12, 8, .1) 20%, rgba(14, 12, 8, .85)); }
+.band__txt { padding: 28px 20px; display: grid; gap: 4px; justify-items: start; color: var(--white); }
+.band__txt p { margin: 0; font: 800 1.5rem/1.05 var(--display); letter-spacing: -.02em; }
+.band__txt .band__big { font-size: clamp(2.3rem, 10vw, 3.6rem); color: var(--cheese); margin-bottom: 14px; }
 
 /* offers */
 .offers { display: grid; gap: 14px; }
@@ -284,9 +305,14 @@ em { font-style: normal; color: var(--cheese-deep); }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .drip i { animation: none !important; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
 
 .see-all { margin-top: 18px; width: 100%; }
 @media (min-width: 720px) { .see-all { width: auto; } }
+
+.band { border-radius: 0; }
+@media (min-width: 720px) { .band { border-radius: 32px; min-height: 380px; } .band__txt { padding: 40px; } }
+@media (max-width: 560px) { .drip i:nth-child(3n+2) { display: none; } }
