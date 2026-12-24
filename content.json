@@ -1,0 +1,39 @@
+{
+  "updated": "2026-12-24T00:00:00.000Z",
+  "photos": {},
+  "offers": [
+    {
+      "id": "friends-feast",
+      "title": "Friends Feast Combo",
+      "label": "For 4 friends",
+      "desc": "2 beef burgers with buffalo sauce + 2 country chicken sandwiches with smoky sauce, crispy fries and 4 soft drinks.",
+      "price": 530,
+      "from": false,
+      "highlight": true,
+      "visible": true,
+      "img": ""
+    },
+    {
+      "id": "kids-meals",
+      "title": "Kids Meals",
+      "label": "Kids",
+      "desc": "Kid-size beef burger, crispy chicken mac & cheese or country chicken sandwich.",
+      "price": 115,
+      "from": true,
+      "highlight": false,
+      "visible": true,
+      "img": ""
+    },
+    {
+      "id": "signature-breakfast",
+      "title": "Signature Breakfast",
+      "label": "Breakfast",
+      "desc": "Butter-cooked eggs, smoked turkey, parmesan & hot cheddar sauce with toast.",
+      "price": 130,
+      "from": false,
+      "highlight": false,
+      "visible": true,
+      "img": ""
+    }
+  ]
+}

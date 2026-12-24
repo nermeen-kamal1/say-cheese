@@ -1,6 +1,11 @@
 // Say Cheese — interactive menu (renders from menu-data.js)
-(function () {
+// Photos chosen on the admin page live in content.json; wait briefly for it, then draw.
+Promise.race([
+  window.SC_CONTENT || Promise.resolve(null),
+  new Promise(function (r) { setTimeout(r, 2000, null); })
+]).then(function (content) {
   var MENU = window.SC_MENU || [];
+  var PHOTOS = (content && content.photos) || {};
   var WA = 'https://wa.me/201043466057';
   var ROOT = '../';
   var $ = function (s, el) { return (el || document).querySelector(s); };
@@ -11,6 +16,8 @@
     if (img.indexOf('u:') === 0) {
       return 'https://images.unsplash.com/photo-' + img.slice(2) + '?w=' + w + '&h=' + h + '&fit=crop&crop=entropy&auto=format&q=70';
     }
+    // uploaded photos have a small version (name-s.jpg) for the list
+    if (img.indexOf('img/uploads/') === 0 && w <= 260) img = img.replace(/\.jpg$/, '-s.jpg');
     return ROOT + img;
   }
   var TAG = { signature: '⭐ Signature', spicy: '🌶️ Spicy', share: '🧀 To share', kids: '🧒 Kids' };
@@ -24,6 +31,7 @@
   MENU.forEach(function (cat) {
     cat.items.forEach(function (it) {
       it.cat = cat;
+      if (Object.prototype.hasOwnProperty.call(PHOTOS, it.id)) it.img = PHOTOS[it.id];
       it.search = [it.en, it.ar, it.desc, (it.ing || []).join(' '), cat.en, cat.ar].join(' ').toLowerCase();
       byId[it.id] = it;
     });
@@ -207,4 +215,4 @@
     history.replaceState(null, '', location.pathname);
     openDish(m[1]);
   }
-})();
+});

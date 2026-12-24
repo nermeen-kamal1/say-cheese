@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Cairo:wght@600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=202612170310">
+  <link rel="stylesheet" href="styles.css?v=202612240100">
 </head>
 <body>
 
@@ -87,27 +87,27 @@
       </div>
       <div class="dishes">
         <a class="dish reveal" href="menu/#dish-melted-burger">
-          <div class="dish__img"><img src="https://images.unsplash.com/photo-1547584370-2cc98b8b8dc8?w=640&h=480&fit=crop&auto=format&q=75" alt="Say Cheese Melted Burger" loading="lazy"></div>
+          <div class="dish__img"><img data-photo="melted-burger" src="https://images.unsplash.com/photo-1547584370-2cc98b8b8dc8?w=640&h=480&fit=crop&auto=format&q=75" alt="Say Cheese Melted Burger" loading="lazy"></div>
           <div class="dish__body"><h3>Say Cheese Melted Burger</h3><p>Beef patty, American cheese, fried mozzarella, fresh mushrooms, cheese sauce.</p><span class="price">250 <small>EGP</small></span></div>
         </a>
         <a class="dish reveal" href="menu/#dish-surf-turf">
-          <div class="dish__img"><img src="https://images.unsplash.com/photo-1627296640646-d1e118f86447?w=640&h=480&fit=crop&auto=format&q=75" alt="Surf and Turf cheese skillet" loading="lazy"></div>
+          <div class="dish__img"><img data-photo="surf-turf" src="https://images.unsplash.com/photo-1627296640646-d1e118f86447?w=640&h=480&fit=crop&auto=format&q=75" alt="Surf and Turf cheese skillet" loading="lazy"></div>
           <div class="dish__body"><h3>Surf &amp; Turf Skillet</h3><p>Shrimp and beef bacon under bubbling cheddar &amp; mozzarella, with garlic bread.</p><span class="price">250 <small>EGP</small></span></div>
         </a>
         <a class="dish reveal" href="menu/#dish-chicken-mac">
-          <div class="dish__img"><img src="https://images.unsplash.com/photo-1667499989723-c4ab9549d63c?w=640&h=480&fit=crop&auto=format&q=75" alt="Crispy Chicken Mac and Cheese" loading="lazy"></div>
+          <div class="dish__img"><img data-photo="chicken-mac" src="https://images.unsplash.com/photo-1667499989723-c4ab9549d63c?w=640&h=480&fit=crop&auto=format&q=75" alt="Crispy Chicken Mac and Cheese" loading="lazy"></div>
           <div class="dish__body"><h3>Crispy Chicken Mac &amp; Cheese</h3><p>Elbow macaroni in rich cheddar sauce, topped with crispy chicken &amp; buffalo sauce.</p><span class="price">160 <small>EGP</small></span></div>
         </a>
         <a class="dish reveal" href="menu/#dish-super-mix">
-          <div class="dish__img"><img src="https://images.unsplash.com/photo-1542574271-7f3b92e6c821?w=640&h=480&fit=crop&auto=format&q=75" alt="Super Mix Burger" loading="lazy"></div>
+          <div class="dish__img"><img data-photo="super-mix" src="https://images.unsplash.com/photo-1542574271-7f3b92e6c821?w=640&h=480&fit=crop&auto=format&q=75" alt="Super Mix Burger" loading="lazy"></div>
           <div class="dish__body"><h3>Super Mix Burger</h3><p>Beef burger topped with crispy chicken strips, beef bacon, smoked turkey &amp; cheese.</p><span class="price">250 <small>EGP</small></span></div>
         </a>
         <a class="dish reveal" href="menu/#dish-club">
-          <div class="dish__img"><img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=640&h=480&fit=crop&auto=format&q=75" alt="Club Sandwich with fries" loading="lazy"></div>
+          <div class="dish__img"><img data-photo="club" src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=640&h=480&fit=crop&auto=format&q=75" alt="Club Sandwich with fries" loading="lazy"></div>
           <div class="dish__body"><h3>Club Sandwich</h3><p>Smoked turkey, roast beef, cheddar, egg, lettuce &amp; tomato on buttered herb toast.</p><span class="price">155 <small>EGP</small></span></div>
         </a>
         <a class="dish reveal" href="menu/#dish-crispy-chicken">
-          <div class="dish__img"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=640&h=480&fit=crop&auto=format&q=75" alt="Crispy Chicken Sandwich" loading="lazy"></div>
+          <div class="dish__img"><img data-photo="crispy-chicken" src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=640&h=480&fit=crop&auto=format&q=75" alt="Crispy Chicken Sandwich" loading="lazy"></div>
           <div class="dish__body"><h3>Crispy Chicken Sandwich</h3><p>Crispy chicken strips, smoked salami, American cheddar, lettuce &amp; smoky sauce.</p><span class="price">150 <small>EGP</small></span></div>
         </a>
       </div>
@@ -126,32 +126,12 @@
     </section>
 
     <!-- OFFERS -->
-    <section class="section" id="offers">
+    <section class="section" id="offers" hidden>
       <div class="section__head reveal">
         <p class="eyebrow">Share the cheese</p>
         <h2>Specials &amp; combos</h2>
       </div>
-      <div class="offers">
-        <article class="offer offer--feature reveal">
-          <span class="tag">For 4 friends</span>
-          <h3>Friends Feast Combo</h3>
-          <p>2 beef burgers with buffalo sauce + 2 country chicken sandwiches with smoky sauce, crispy fries and 4 soft drinks.</p>
-          <div class="offer__foot"><span class="price price--big">530 <small>EGP</small></span>
-            <a class="btn btn--dark btn--sm" href="https://wa.me/201043466057?text=Hi%20Say%20Cheese!%20I%27d%20like%20to%20order%20the%20Friends%20Feast%20Combo." target="_blank" rel="noopener">Order <svg class="btn__arrow"><use href="#i-arrow"/></svg></a></div>
-        </article>
-        <article class="offer reveal">
-          <span class="tag tag--soft">Kids</span>
-          <h3>Kids Meals</h3>
-          <p>Kid-size beef burger, crispy chicken mac &amp; cheese or country chicken sandwich.</p>
-          <span class="price">from 115 <small>EGP</small></span>
-        </article>
-        <article class="offer reveal">
-          <span class="tag tag--soft">Breakfast</span>
-          <h3>Signature Breakfast</h3>
-          <p>Butter-cooked eggs, smoked turkey, parmesan &amp; hot cheddar sauce with toast.</p>
-          <span class="price">130 <small>EGP</small></span>
-        </article>
-      </div>
+      <div class="offers" id="offers-list"></div>
     </section>
 
     <!-- LOCATION -->
@@ -204,6 +184,6 @@
     <a class="dock__icon" href="https://www.google.com/maps/dir/?api=1&amp;destination=Say%20Cheese%20Al%20Obour%2C%206FJ4%2BPC2%2C%20Obour%2C%20Egypt" target="_blank" rel="noopener" aria-label="Directions"><svg><use href="#i-nav"/></svg></a>
   </div>
 
-  <script src="script.js?v=202612170310" defer></script>
+  <script src="script.js?v=202612240100" defer></script>
 </body>
 </html>
