@@ -6,7 +6,7 @@
 window.SC_MENU = [
   {
     id: "burgers", en: "Gourmet Burgers", ar: "البرجر البقري الفاخر",
-    note: "Every burger comes with seasoned fries and a soft drink.",
+    note: "Every burger comes with seasoned fries.",
     items: [
       { id: "old-taste", en: "Burger Old Taste", ar: "برجر أولد تيست", price: 160, img: "u:1568901346375-23c9450c58cd",
         desc: "A classic grilled beef burger with fresh vegetables and mayo.", ing: ["Beef patty", "Lettuce", "Tomato", "Mayo"] },
@@ -27,7 +27,7 @@ window.SC_MENU = [
       { id: "sausage-beef", en: "Sausage & Beef Burger", ar: "سوسيدج برجر (برجر بالسجق)", price: 190, img: "u:1625683257212-116d74981941",
         desc: "Beef burger covered with smoked sausage, smoky sauce and American cheddar.", ing: ["Beef patty", "Smoked sausage", "Smoky sauce", "American cheddar"] },
       { id: "friends-combo", en: "Friends Feast Combo", ar: "عرض الأصدقاء", price: 530, img: "u:1767065626922-c3928cabbe27", tags: ["share"],
-        desc: "2 beef burgers with buffalo sauce + 2 country chicken sandwiches with smoky sauce, crispy seasoned fries and 4 soft drinks.", ing: ["2 beef burgers", "2 country chicken sandwiches", "Fries", "4 soft drinks"], noInc: true },
+        desc: "2 beef burgers with buffalo sauce + 2 country chicken sandwiches with smoky sauce, and crispy seasoned fries.", ing: ["2 beef burgers", "2 country chicken sandwiches", "Fries"], noInc: true },
     ],
   },
   {
@@ -82,7 +82,7 @@ window.SC_MENU = [
       { id: "nashville-sandwich", en: "Spicy Nashville Chicken Sandwich", ar: "ساندوتش تشيكن ناشفيل الحار", price: 165, img: "u:1703219342329-fce8488cf443", tags: ["spicy"],
         desc: "Crispy fried chicken breast with smoked turkey, melted American cheddar, lettuce, pickles, tomato, mayo and smoky sauce.", ing: ["Crispy chicken", "Smoked turkey", "American cheddar", "Pickles", "Smoky sauce"] },
       { id: "country-chicken", en: "Country Chicken Sandwich", ar: "ساندوتش تشيكن كانتري", price: 165, img: "u:1700768400970-428c50bffc11",
-        desc: "Crispy fried chicken breast with smoked turkey, melted American cheddar, lettuce, pickles, tomato, mayo and smoky sauce. Includes a soft drink.", ing: ["Crispy chicken", "Smoked turkey", "American cheddar", "Pickles", "Smoky sauce"] },
+        desc: "Crispy fried chicken breast with smoked turkey, melted American cheddar, lettuce, pickles, tomato, mayo and smoky sauce.", ing: ["Crispy chicken", "Smoked turkey", "American cheddar", "Pickles", "Smoky sauce"] },
     ],
   },
   {
@@ -146,11 +146,11 @@ window.SC_MENU = [
     id: "kids", en: "Kids Meals", ar: "وجبات الأطفال",
     items: [
       { id: "kids-burger", en: "Kids Beef Burger", ar: "برجر", price: 115, img: "u:1594212699903-ec8a3eca50f5", tags: ["kids"],
-        desc: "A fresh, kid-friendly beef burger with no hot spices, served with crispy fries and a juice or soft drink.", ing: ["Beef patty", "Fries", "Juice or soft drink"] },
+        desc: "A fresh, kid-friendly beef burger with no hot spices, served with crispy fries.", ing: ["Beef patty", "Fries"] },
       { id: "kids-mac", en: "Kids Crispy Chicken Mac & Cheese", ar: "باستا ماك آند تشيز بالدجاج", price: 115, img: "u:1752095809237-1fe8b70995a2", tags: ["kids"],
         desc: "Macaroni in cheddar sauce with crispy chicken pieces and buffalo sauce, plus a soft drink.", ing: ["Macaroni", "Cheddar sauce", "Crispy chicken", "Soft drink"] },
       { id: "kids-country", en: "Kids Country Chicken Sandwich", ar: "ساندوتش تشيكن كانتري", price: 115, img: "u:1760533536289-9e4106eaf62e", tags: ["kids"],
-        desc: "Crispy chicken with smoked turkey and American cheddar, with fries and a soft drink.", ing: ["Crispy chicken", "Smoked turkey", "Cheddar", "Fries", "Soft drink"] },
+        desc: "Crispy chicken with smoked turkey and American cheddar, with fries.", ing: ["Crispy chicken", "Smoked turkey", "Cheddar", "Fries"] },
     ],
   },
   {

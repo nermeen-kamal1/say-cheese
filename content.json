@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-26T06:33:26.000Z",
+  "updated": "2026-12-26T06:41:17.000Z",
   "photos": {
     "caramelized-onion": "img/uploads/caramelized-onion-1224.jpg",
-    "old-taste": "img/uploads/my1q07s59qi7.jpg",
     "melted-burger": "img/uploads/melted-burger-1224.jpg",
     "country-chicken": "img/uploads/country-chicken-1224.jpg",
     "buffalo-smoky": "img/uploads/buffalo-smoky-1224.jpg",
@@ -12,14 +11,15 @@
     "arrabbiata": "img/uploads/arrabbiata-1224.jpg",
     "chicken-mac": "img/uploads/chicken-mac-1226.jpg",
     "alfredo": "img/uploads/alfredo-1226.jpg",
-    "pesto": "img/uploads/pesto-1226.jpg"
+    "pesto": "img/uploads/pesto-1226.jpg",
+    "cowboy": "img/uploads/cowboy-1226.jpg"
   },
   "offers": [
     {
       "id": "friends-feast",
       "title": "Friends Feast Combo",
       "label": "For 4 friends",
-      "desc": "2 beef burgers with buffalo sauce + 2 country chicken sandwiches with smoky sauce, crispy fries and 4 soft drinks.",
+      "desc": "2 beef burgers with buffalo sauce + 2 country chicken sandwiches with smoky sauce, and crispy fries.",
       "price": 530,
       "from": false,
       "highlight": true,
