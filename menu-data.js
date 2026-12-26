@@ -148,7 +148,7 @@ window.SC_MENU = [
       { id: "kids-burger", en: "Kids Beef Burger", ar: "برجر", price: 115, img: "u:1594212699903-ec8a3eca50f5", tags: ["kids"],
         desc: "A fresh, kid-friendly beef burger with no hot spices, served with crispy fries.", ing: ["Beef patty", "Fries"] },
       { id: "kids-mac", en: "Kids Crispy Chicken Mac & Cheese", ar: "باستا ماك آند تشيز بالدجاج", price: 115, img: "u:1752095809237-1fe8b70995a2", tags: ["kids"],
-        desc: "Macaroni in cheddar sauce with crispy chicken pieces and buffalo sauce, plus a soft drink.", ing: ["Macaroni", "Cheddar sauce", "Crispy chicken", "Soft drink"] },
+        desc: "Macaroni in cheddar sauce with crispy chicken pieces and buffalo sauce.", ing: ["Macaroni", "Cheddar sauce", "Crispy chicken"] },
       { id: "kids-country", en: "Kids Country Chicken Sandwich", ar: "ساندوتش تشيكن كانتري", price: 115, img: "u:1760533536289-9e4106eaf62e", tags: ["kids"],
         desc: "Crispy chicken with smoked turkey and American cheddar, with fries.", ing: ["Crispy chicken", "Smoked turkey", "Cheddar", "Fries"] },
     ],
