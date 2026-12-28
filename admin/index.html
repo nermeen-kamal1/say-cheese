@@ -69,12 +69,15 @@
   <dialog id="offer-dialog" aria-labelledby="offer-heading">
     <form id="offer-form" class="form" method="dialog">
       <h2 id="offer-heading">Offer</h2>
-      <label>Name <input name="title" required maxlength="80"></label>
-      <label>Description <textarea name="desc" rows="3" maxlength="300"></textarea></label>
+      <label>Name in English <input name="title" required maxlength="80"></label>
+      <label>Name in Arabic <input name="title_ar" dir="rtl" lang="ar" maxlength="80"></label>
+      <label>Description in English <textarea name="desc" rows="3" maxlength="300"></textarea></label>
+      <label>Description in Arabic <textarea name="desc_ar" dir="rtl" lang="ar" rows="3" maxlength="300"></textarea></label>
       <label>Price in EGP <input name="price" type="number" min="0" step="any" inputmode="decimal"></label>
       <label>Old price, shown crossed out (optional) <input name="was" type="number" min="0" step="any" inputmode="decimal"></label>
       <label class="check"><input name="from" type="checkbox"> Show as “from” this price</label>
-      <label>Small label (optional) <input name="label" maxlength="30" placeholder="Weekend only"></label>
+      <label>Small label in English (optional) <input name="label" maxlength="30" placeholder="Weekend only"></label>
+      <label>Small label in Arabic (optional) <input name="label_ar" dir="rtl" lang="ar" maxlength="30"></label>
       <div class="photo-row">
         <img id="offer-photo" alt="Offer photo" hidden>
         <button class="btn btn--ghost btn--sm" id="offer-pick" type="button">Add photo</button>
@@ -104,7 +107,7 @@
   </dialog>
 
   <input id="file" type="file" accept="image/*" hidden>
-  <script src="../menu-data.js?v=202612290100"></script>
-  <script src="admin.js?v=202612290100"></script>
+  <script src="../menu-data.js?v=202612290300"></script>
+  <script src="admin.js?v=202612290300"></script>
 </body>
 </html>

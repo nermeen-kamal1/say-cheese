@@ -7,7 +7,10 @@ Promise.race([
   var MENU = window.SC_MENU || [];
   var PHOTOS = (content && content.photos) || {};
   var WA = 'https://wa.me/201043466057';
-  var ROOT = '../';
+  var ROOT = '../', T = window.SC_T;
+  var ingAr = window.SC_ING_AR || {};
+  // spelling Arabic readers mix freely: أ/إ/آ = ا, ة = ه, ى = ي
+  var norm = function (s) { return s.toLowerCase().replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[\u064B-\u0652]/g, ''); };
   var $ = function (s, el) { return (el || document).querySelector(s); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
 
@@ -20,19 +23,22 @@ Promise.race([
     if (img.indexOf('img/uploads/') === 0 && w <= 260) img = img.replace(/\.jpg$/, '-s.jpg');
     return ROOT + img;
   }
-  var TAG = { signature: '⭐ Signature', spicy: '🌶️ Spicy', share: '🧀 To share', kids: '🧒 Kids' };
+  var TAG = { signature: T('⭐ Signature', '⭐ مميز'), spicy: T('🌶️ Spicy', '🌶️ حار'), share: T('🧀 To share', '🧀 للمشاركة'), kids: T('🧒 Kids', '🧒 أطفال') };
   function badges(tags) {
     return (tags || []).map(function (t) { return '<span class="badge-s badge-s--' + t + '">' + TAG[t] + '</span>'; }).join('');
   }
-  function price(p) { return p + ' <small>EGP</small>'; }
+  function price(p) { return p + ' <small>' + T('EGP', 'جنيه') + '</small>'; }
 
   // index items
   var byId = {};
   MENU.forEach(function (cat) {
+    cat.name = T(cat.en, cat.ar); cat.other = T(cat.ar, cat.en); cat.note = T(cat.note, cat.note_ar);
     cat.items.forEach(function (it) {
       it.cat = cat;
       if (Object.prototype.hasOwnProperty.call(PHOTOS, it.id)) it.img = PHOTOS[it.id];
-      it.search = [it.en, it.ar, it.desc, (it.ing || []).join(' '), cat.en, cat.ar].join(' ').toLowerCase();
+      var ing = it.ing || [], arabic = ing.map(function (x) { return ingAr[x] || x; });
+      it.search = norm([it.en, it.ar, it.desc, it.desc_ar, ing.join(' '), arabic.join(' '), cat.en, cat.ar].join(' '));
+      it.name = T(it.en, it.ar); it.other = T(it.ar, it.en); it.desc = T(it.desc, it.desc_ar); it.ing = T(ing, arabic);
       byId[it.id] = it;
     });
   });
@@ -40,25 +46,25 @@ Promise.race([
   // ---------- render ----------
   var cats = $('#cats'), sections = $('#sections');
   cats.innerHTML = MENU.map(function (c) {
-    return '<a class="cat" href="#' + c.id + '" data-cat="' + c.id + '">' + esc(c.en) + '</a>';
+    return '<a class="cat" href="#' + c.id + '" data-cat="' + c.id + '">' + esc(c.name) + '</a>';
   }).join('');
 
   sections.innerHTML = MENU.map(function (c) {
     var small = c.compact;
     return '<section class="msec" id="' + c.id + '" data-cat="' + c.id + '">' +
-      '<div class="msec__head"><h2>' + esc(c.en) + ' <span lang="ar" dir="rtl">' + esc(c.ar) + '</span></h2>' +
+      '<div class="msec__head"><h2>' + esc(c.name) + ' <span lang="' + T('ar', 'en') + '">' + esc(c.other) + '</span></h2>' +
       (c.note ? '<p class="msec__note">' + esc(c.note) + '</p>' : '') + '</div>' +
       '<div class="grid' + (small ? ' grid--compact' : '') + '">' +
       c.items.map(function (it) {
         var w = small ? 160 : 260;
         return '<button type="button" class="item" data-id="' + it.id + '">' +
           '<span class="item__txt">' +
-            '<span class="item__name">' + esc(it.en) + '</span>' +
-            '<span class="item__ar" lang="ar">' + esc(it.ar) + '</span>' +
+            '<span class="item__name">' + esc(it.name) + '</span>' +
+            '<span class="item__ar" lang="' + T('ar', 'en') + '">' + esc(it.other) + '</span>' +
             '<span class="item__desc">' + esc(it.desc) + '</span>' +
             '<span class="item__foot"><span class="item__price">' + price(it.price) + '</span>' + badges(it.tags) + '</span>' +
           '</span>' +
-          '<span class="item__img"><img loading="lazy" decoding="async" alt="' + esc(it.en) + '" src="' + imgUrl(it.img, w, w) + '">' +
+          '<span class="item__img"><img loading="lazy" decoding="async" alt="' + esc(it.name) + '" src="' + imgUrl(it.img, w, w) + '">' +
           '<span class="item__add" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></span>' +
         '</button>';
       }).join('') +
@@ -72,8 +78,8 @@ Promise.race([
   $('#loved-track').innerHTML = lovedIds.map(function (id) {
     var it = byId[id];
     return '<button type="button" class="lcard" data-id="' + id + '">' +
-      '<img loading="lazy" alt="' + esc(it.en) + '" src="' + imgUrl(it.img, 520, 650) + '">' +
-      '<span class="lcard__txt"><b>' + esc(it.en) + '</b><span class="lcard__price">' + it.price + ' EGP</span></span></button>';
+      '<img loading="lazy" alt="' + esc(it.name) + '" src="' + imgUrl(it.img, 520, 650) + '">' +
+      '<span class="lcard__txt"><b>' + esc(it.name) + '</b><span class="lcard__price">' + price(it.price) + '</span></span></button>';
   }).join('');
 
   // image fade-in
@@ -110,7 +116,7 @@ Promise.race([
   var q = $('#q'), qClear = $('#q-clear'), empty = $('#empty'), loved = $('#loved');
   var active = null;
   function apply() {
-    var term = q.value.trim().toLowerCase();
+    var term = norm(q.value.trim());
     qClear.hidden = !term;
     var any = false;
     MENU.forEach(function (c) {
@@ -128,7 +134,7 @@ Promise.race([
     });
     loved.hidden = !!(term || active);
     empty.hidden = any;
-    if (!any) empty.querySelector('span').textContent = q.value.trim() || (active ? 'this filter' : '');
+    if (!any) empty.querySelector('span').textContent = q.value.trim() || (active ? T('this filter', 'التصفية دي') : '');
   }
   q.addEventListener('input', apply);
   qClear.addEventListener('click', function () { q.value = ''; apply(); q.focus(); });
@@ -149,17 +155,17 @@ Promise.race([
     var it = byId[id]; if (!it) return;
     current = it;
     $('#s-img').src = imgUrl(it.img, 900, 620);
-    $('#s-img').alt = it.en;
+    $('#s-img').alt = it.name;
     $('#s-tags').innerHTML = badges(it.tags);
-    $('#s-name').textContent = it.en;
-    $('#s-ar').textContent = it.ar;
+    $('#s-name').textContent = it.name;
+    $('#s-ar').textContent = it.other; $('#s-ar').lang = T('ar', 'en');
     $('#s-price').innerHTML = price(it.price);
     $('#s-desc').textContent = it.desc;
     var ing = it.ing || [];
     $('#s-ing-wrap').hidden = !ing.length;
     $('#s-ing').innerHTML = ing.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
     $('#s-note').textContent = it.cat.note || '';
-    $('#s-order').href = WA + '?text=' + encodeURIComponent('Hi Say Cheese! 🧀 I\'d like to order: ' + it.en + ' (' + it.price + ' EGP)');
+    $('#s-order').href = WA + '?text=' + encodeURIComponent(T('Hi Say Cheese! 🧀 I\'d like to order: ', 'أهلاً ساي تشيز! 🧀 عايز أطلب: ') + it.name + ' (' + it.price + T(' EGP)', ' جنيه)'));
     sheet.classList.remove('is-closing');
     if (!sheet.open) sheet.showModal();
     $('.sheet__card', sheet).scrollTop = 0;
@@ -204,9 +210,9 @@ Promise.race([
   $('#s-share').addEventListener('click', function () {
     if (!current) return;
     var url = location.href.split('#')[0] + '#dish-' + current.id;
-    var data = { title: current.en + ' · Say Cheese', text: current.en + ' – ' + current.price + ' EGP at Say Cheese 🧀', url: url };
+    var data = { title: current.name + T(' · Say Cheese', ' · ساي تشيز'), text: current.name + ' – ' + current.price + T(' EGP at Say Cheese 🧀', ' جنيه في ساي تشيز 🧀'), url: url };
     if (navigator.share) navigator.share(data).catch(function () {});
-    else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { say('Link copied'); });
+    else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { say(T('Link copied', 'تم نسخ الرابط')); });
   });
 
   // deep link on load (#dish-xyz or #category)

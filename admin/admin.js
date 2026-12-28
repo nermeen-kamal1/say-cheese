@@ -202,7 +202,7 @@
     editing = o;
     $('#offer-heading').textContent = o ? 'Edit offer' : 'New offer';
     o = o || { visible: true };
-    ['title', 'desc', 'price', 'was', 'label'].forEach(function (k) { form.elements[k].value = o[k] || ''; });
+    ['title', 'title_ar', 'desc', 'desc_ar', 'price', 'was', 'label', 'label_ar'].forEach(function (k) { form.elements[k].value = o[k] || ''; });
     form.elements.from.checked = !!o.from;
     form.elements.highlight.checked = !!o.highlight;
     form.elements.visible.checked = o.visible !== false;
@@ -219,8 +219,11 @@
     var o = {
       id: editing ? editing.id : 'offer-' + Date.now().toString(36),
       title: title, label: f.label.value.trim(), desc: f.desc.value.trim(),
+      title_ar: f.title_ar.value.trim(), label_ar: f.label_ar.value.trim(), desc_ar: f.desc_ar.value.trim(),
       price: Number(f.price.value) || 0, was: Number(f.was.value) || 0, from: f.from.checked, highlight: f.highlight.checked, visible: f.visible.checked, img: offerImg
     };
+    // the Arabic version of the picture belongs to the old photo, so a new photo replaces both
+    if (editing && editing.img_ar && editing.img === offerImg) o.img_ar = editing.img_ar;
     if (editing) draft.offers = draft.offers.map(function (x) { return x.id === o.id ? o : x; });
     else draft.offers.unshift(o);
     $('#offer-dialog').close();
@@ -312,7 +315,7 @@
   // ---------- publish ----------
   function uploadsIn(c) {
     return Object.keys(c.photos).map(function (k) { return c.photos[k]; })
-      .concat(c.offers.map(function (o) { return o.img; }))
+      .concat(c.offers.map(function (o) { return o.img; }), c.offers.map(function (o) { return o.img_ar; }))
       .filter(function (p) { return p && p.indexOf('img/uploads/') === 0; });
   }
   var small = function (p) { return p.replace(/\.jpg$/, '-s.jpg'); };

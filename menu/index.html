@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Menu · Say Cheese · Melted Cheese Kitchen</title>
+  <title data-ar="المنيو · ساي تشيز · مطبخ الجبنة السايحة">Menu · Say Cheese · Melted Cheese Kitchen</title>
   <meta name="description" content="Browse the Say Cheese menu: gourmet burgers, cheese skillets, pastas, sandwiches, breakfast and drinks with prices.">
   <meta name="theme-color" content="#FFC20E">
   <meta property="og:title" content="Say Cheese Menu">
@@ -14,9 +14,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Cairo:wght@600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=202612290100">
-  <link rel="stylesheet" href="../menu.css?v=202612240100">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=202612290300">
+  <link rel="stylesheet" href="../menu.css?v=202612290300">
+  <script src="../lang.js?v=202612290300"></script>
 </head>
 <body class="menu-page">
 
@@ -31,63 +32,64 @@
   </svg>
 
   <header class="topbar mtop">
-    <a class="icon-btn" href="../" aria-label="Back to home"><svg><use href="#i-back"/></svg></a>
+    <a class="icon-btn" href="../" aria-label="Back to home" data-ar-aria-label="رجوع للرئيسية"><svg class="flip"><use href="#i-back"/></svg></a>
     <a href="../" class="brand"><img src="../img/logo.jpg" alt="" width="36" height="36"><span>Say Cheese</span></a>
-    <a class="icon-btn" href="../menu.pdf" target="_blank" rel="noopener" aria-label="Open printable PDF menu" title="PDF menu"><svg><use href="#i-pdf"/></svg></a>
+    <button class="pill lang" id="lang" type="button" lang="ar" data-ar="English">العربية</button>
+    <a class="icon-btn" href="../menu.pdf" target="_blank" rel="noopener" aria-label="Open printable PDF menu" title="PDF menu" data-ar-aria-label="افتح المنيو PDF للطباعة" data-ar-title="المنيو PDF"><svg><use href="#i-pdf"/></svg></a>
   </header>
 
   <section class="mhero">
-    <p class="eyebrow">Melted Cheese Kitchen</p>
-    <h1>The Menu <span lang="ar" dir="rtl">المنيو</span></h1>
+    <p class="eyebrow" data-ar="مطبخ الجبنة السايحة">Melted Cheese Kitchen</p>
+    <h1 data-ar="المنيو">The Menu</h1>
     <label class="search">
       <svg><use href="#i-search"/></svg>
-      <input id="q" type="search" placeholder="Search dishes, cheese, chicken…" autocomplete="off" enterkeyhint="search">
-      <button id="q-clear" type="button" aria-label="Clear search" hidden><svg><use href="#i-x"/></svg></button>
+      <input id="q" type="search" placeholder="Search dishes, cheese, chicken…" data-ar-placeholder="دور على طبق، جبنة، دجاج…" autocomplete="off" enterkeyhint="search">
+      <button id="q-clear" type="button" aria-label="Clear search" data-ar-aria-label="امسح البحث" hidden><svg><use href="#i-x"/></svg></button>
     </label>
-    <div class="filters" role="group" aria-label="Filters">
-      <button type="button" class="fchip" data-filter="signature">⭐ Signature</button>
-      <button type="button" class="fchip" data-filter="spicy">🌶️ Spicy</button>
-      <button type="button" class="fchip" data-filter="share">🧀 To share</button>
-      <button type="button" class="fchip" data-filter="under100">Under 100 EGP</button>
+    <div class="filters" role="group" aria-label="Filters" data-ar-aria-label="تصفية">
+      <button type="button" class="fchip" data-filter="signature" data-ar="⭐ مميز">⭐ Signature</button>
+      <button type="button" class="fchip" data-filter="spicy" data-ar="🌶️ حار">🌶️ Spicy</button>
+      <button type="button" class="fchip" data-filter="share" data-ar="🧀 للمشاركة">🧀 To share</button>
+      <button type="button" class="fchip" data-filter="under100" data-ar="أقل من 100 جنيه">Under 100 EGP</button>
     </div>
   </section>
 
-  <nav class="cats" id="cats" aria-label="Menu categories"></nav>
+  <nav class="cats" id="cats" aria-label="Menu categories" data-ar-aria-label="أقسام المنيو"></nav>
 
   <main class="mwrap">
-    <section class="loved" id="loved" aria-label="Most loved">
-      <div class="loved__head"><h2>Most loved</h2><span class="muted">Swipe →</span></div>
+    <section class="loved" id="loved" aria-label="Most loved" data-ar-aria-label="الأكثر طلبًا">
+      <div class="loved__head"><h2 data-ar="المفضلة عندكم">Most loved</h2><span class="muted" data-ar="اسحب ←">Swipe →</span></div>
       <div class="loved__track" id="loved-track"></div>
     </section>
     <div id="sections"></div>
-    <p class="empty" id="empty" hidden>No dishes match “<span></span>”. Try “cheese”, “chicken” or “pasta”.</p>
-    <p class="fineprint">Prices in Egyptian pounds (EGP). Photos are illustrative.</p>
+    <p class="empty" id="empty" hidden data-ar="مفيش أطباق مطابقة لـ “<span></span>”. جرب “جبنة” أو “دجاج” أو “باستا”.">No dishes match “<span></span>”. Try “cheese”, “chicken” or “pasta”.</p>
+    <p class="fineprint" data-ar="الأسعار بالجنيه المصري. الصور للتوضيح.">Prices in Egyptian pounds (EGP). Photos are illustrative.</p>
   </main>
 
   <footer class="footer">
     <img src="../img/logo.jpg" alt="Say Cheese" width="64" height="64" loading="lazy">
-    <p>Say Cheese · C3 Mall, Al Obour</p>
-    <p class="footer__small"><a href="../">Home</a> · <a href="../menu.pdf" target="_blank" rel="noopener">PDF menu</a> · <a href="https://wa.me/201043466057" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p data-ar="ساي تشيز · مول C3، العبور">Say Cheese · C3 Mall, Al Obour</p>
+    <p class="footer__small"><a href="../" data-ar="الرئيسية">Home</a> · <a href="../menu.pdf" target="_blank" rel="noopener" data-ar="المنيو PDF">PDF menu</a> · <a href="https://wa.me/201043466057" target="_blank" rel="noopener" data-ar="واتساب">WhatsApp</a></p>
   </footer>
 
-  <a class="order-fab" href="https://wa.me/201043466057" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> Order on WhatsApp</a>
+  <a class="order-fab" href="https://wa.me/201043466057" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> <span data-ar="اطلب على واتساب">Order on WhatsApp</span></a>
 
   <!-- dish detail sheet -->
   <dialog class="sheet" id="sheet" aria-labelledby="s-name">
     <div class="sheet__card">
-      <button class="sheet__close" type="button" aria-label="Close" data-close><svg><use href="#i-x"/></svg></button>
+      <button class="sheet__close" type="button" aria-label="Close" data-ar-aria-label="إغلاق" data-close><svg><use href="#i-x"/></svg></button>
       <div class="sheet__img"><img id="s-img" alt=""></div>
       <div class="sheet__body">
         <div class="sheet__tags" id="s-tags"></div>
         <h2 id="s-name"></h2>
-        <p class="sheet__ar" id="s-ar" lang="ar" dir="rtl"></p>
+        <p class="sheet__ar" id="s-ar"></p>
         <p class="sheet__price" id="s-price"></p>
         <p class="sheet__desc" id="s-desc"></p>
-        <div id="s-ing-wrap"><h3>What's inside</h3><ul class="ing" id="s-ing"></ul></div>
+        <div id="s-ing-wrap"><h3 data-ar="المكونات">What's inside</h3><ul class="ing" id="s-ing"></ul></div>
         <p class="sheet__note" id="s-note"></p>
         <div class="sheet__actions">
-          <a class="btn btn--primary" id="s-order" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> Order this on WhatsApp</a>
-          <button class="btn btn--ghost" id="s-share" type="button"><svg><use href="#i-share"/></svg> Share</button>
+          <a class="btn btn--primary" id="s-order" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> <span data-ar="اطلبه على واتساب">Order this on WhatsApp</span></a>
+          <button class="btn btn--ghost" id="s-share" type="button"><svg><use href="#i-share"/></svg> <span data-ar="مشاركة">Share</span></button>
         </div>
       </div>
     </div>
@@ -96,7 +98,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>window.SC_CONTENT = fetch("../content.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });</script>
-  <script src="../menu-data.js?v=202612290100"></script>
-  <script src="../menu.js?v=202612240100"></script>
+  <script src="../menu-data.js?v=202612290300"></script>
+  <script src="../menu.js?v=202612290300"></script>
 </body>
 </html>

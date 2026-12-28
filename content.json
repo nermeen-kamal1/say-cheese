@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28T22:42:48.000Z",
+  "updated": "2026-12-28T22:54:45.000Z",
   "photos": {
     "caramelized-onion": "img/uploads/caramelized-onion-1224.jpg",
-    "melted-burger": "img/uploads/melted-burger-1229.jpg",
+    "melted-burger": "img/uploads/melted-burger-1229b.jpg",
     "country-chicken": "img/uploads/country-chicken-1224.jpg",
     "buffalo-smoky": "img/uploads/buffalo-smoky-1224.jpg",
     "negresco": "img/uploads/negresco-1224.jpg",
@@ -12,80 +12,106 @@
     "chicken-mac": "img/uploads/chicken-mac-1226.jpg",
     "alfredo": "img/uploads/alfredo-1226.jpg",
     "pesto": "img/uploads/pesto-1226.jpg",
-    "cowboy": "img/uploads/cowboy-1226.jpg"
+    "cowboy": "img/uploads/cowboy-1226.jpg",
+    "crispy-chicken": "img/uploads/crispy-chicken-1229b.jpg",
+    "brown-mushroom": "img/uploads/brown-mushroom-1229b.jpg"
   },
   "offers": [
     {
       "id": "xmas-1",
-      "title": "🍝 العرض الأول",
-      "label": "⏳ عرض لفترة محدودة",
-      "desc": "2 باستا ألفريدو\n2 باستا ناشفيل\n1 طاسة سجق",
+      "title": "🍝 Offer One",
+      "label": "⏳ Limited-time offer",
+      "desc": "2 Alfredo Pasta\n2 Nashville Pasta\n1 Sausage Skillet",
       "price": 690,
       "was": 860,
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/offer-1-1229.jpg"
+      "img": "img/uploads/offer-1-en-1229b.jpg",
+      "title_ar": "🍝 العرض الأول",
+      "desc_ar": "2 باستا ألفريدو\n2 باستا ناشفيل\n1 طاسة سجق",
+      "label_ar": "⏳ عرض لفترة محدودة",
+      "img_ar": "img/uploads/offer-1-ar-1229b.jpg"
     },
     {
       "id": "xmas-2",
-      "title": "🍝 العرض الثاني",
-      "label": "⏳ عرض لفترة محدودة",
-      "desc": "2 باستا ألفريدو\n1 طاسة سجق\n1 جريل تشيكن",
+      "title": "🍝 Offer Two",
+      "label": "⏳ Limited-time offer",
+      "desc": "2 Alfredo Pasta\n1 Sausage Skillet\n1 Grilled Chicken Skillet",
       "price": 550,
       "was": 670,
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/offer-2-1229.jpg"
+      "img": "img/uploads/offer-2-en-1229b.jpg",
+      "title_ar": "🍝 العرض الثاني",
+      "desc_ar": "2 باستا ألفريدو\n1 طاسة سجق\n1 جريل تشيكن",
+      "label_ar": "⏳ عرض لفترة محدودة",
+      "img_ar": "img/uploads/offer-2-ar-1229b.jpg"
     },
     {
       "id": "xmas-3",
-      "title": "🍔 العرض الثالث",
-      "label": "⏳ عرض لفترة محدودة",
-      "desc": "1 ساي تشيز برجر\n1 براون مشروم برجر\n1 كراملايز برجر\n1 طاسة سجق",
+      "title": "🍔 Offer Three",
+      "label": "⏳ Limited-time offer",
+      "desc": "1 Say Cheese Burger\n1 Brown Mushroom Burger\n1 Caramelized Onion Burger\n1 Sausage Skillet",
       "price": 630,
       "was": 790,
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/offer-3-1229.jpg"
+      "img": "img/uploads/offer-3-en-1229b.jpg",
+      "title_ar": "🍔 العرض الثالث",
+      "desc_ar": "1 ساي تشيز برجر\n1 براون مشروم برجر\n1 كراملايز برجر\n1 طاسة سجق",
+      "label_ar": "⏳ عرض لفترة محدودة",
+      "img_ar": "img/uploads/offer-3-ar-1229b.jpg"
     },
     {
       "id": "xmas-4",
-      "title": "🍔 العرض الرابع",
-      "label": "⏳ عرض لفترة محدودة",
-      "desc": "3 كراملايز برجر\n3 كرسبي تشيكن\n6 فرايز 🍟",
+      "title": "🍔 Offer Four",
+      "label": "⏳ Limited-time offer",
+      "desc": "3 Caramelized Onion Burgers\n3 Crispy Chicken Sandwiches\n6 Fries 🍟",
       "price": 750,
       "was": 1000,
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/offer-4-1229.jpg"
+      "img": "img/uploads/offer-4-en-1229b.jpg",
+      "title_ar": "🍔 العرض الرابع",
+      "desc_ar": "3 كراملايز برجر\n3 كرسبي تشيكن\n6 فرايز 🍟",
+      "label_ar": "⏳ عرض لفترة محدودة",
+      "img_ar": "img/uploads/offer-4-ar-1229b.jpg"
     },
     {
       "id": "friends-feast",
-      "title": "👪 العرض الخامس",
-      "label": "⏳ عرض لفترة محدودة",
-      "desc": "2 ساندوتش بيف برجر بصوص بافلو\n2 ساندوتش تشيكن كانتري بصوص سموكي\nبطاطس مقلية مقرمشة متبلة 🍟\n4 مشروبات غازية 🥤",
+      "title": "👪 Offer Five",
+      "label": "⏳ Limited-time offer",
+      "desc": "2 Beef Burgers with buffalo sauce\n2 Country Chicken Sandwiches with smoky sauce\nCrispy seasoned fries 🍟\n4 soft drinks 🥤",
       "price": 530,
       "was": 720,
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/offer-5-1229.jpg"
+      "img": "img/uploads/offer-5-en-1229b.jpg",
+      "title_ar": "👪 العرض الخامس",
+      "desc_ar": "2 ساندوتش بيف برجر بصوص بافلو\n2 ساندوتش تشيكن كانتري بصوص سموكي\nبطاطس مقلية مقرمشة متبلة 🍟\n4 مشروبات غازية 🥤",
+      "label_ar": "⏳ عرض لفترة محدودة",
+      "img_ar": "img/uploads/offer-5-ar-1229b.jpg"
     },
     {
       "id": "xmas-couples",
-      "title": "❤️ عرض الكابلز",
-      "label": "⏳ عرض لفترة محدودة",
-      "desc": "2 باستا ماك أند تشيز\n2 مشروب غازي 🥤\n1 باكيت بطاطس 🍟",
+      "title": "❤️ Couples Offer",
+      "label": "⏳ Limited-time offer",
+      "desc": "2 Mac & Cheese Pasta\n2 soft drinks 🥤\n1 pack of fries 🍟",
       "price": 300,
       "was": 400,
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/offer-couples-1229.jpg"
+      "img": "img/uploads/offer-couples-en-1229b.jpg",
+      "title_ar": "❤️ عرض الكابلز",
+      "desc_ar": "2 باستا ماك أند تشيز\n2 مشروب غازي 🥤\n1 باكيت بطاطس 🍟",
+      "label_ar": "⏳ عرض لفترة محدودة",
+      "img_ar": "img/uploads/offer-couples-ar-1229b.jpg"
     },
     {
       "id": "kids-meals",
@@ -96,7 +122,10 @@
       "from": true,
       "highlight": false,
       "visible": true,
-      "img": ""
+      "img": "",
+      "title_ar": "وجبات الأطفال",
+      "label_ar": "أطفال",
+      "desc_ar": "برجر بقري أو باستا ماك آند تشيز بالدجاج أو ساندوتش تشيكن كانتري بحجم الأطفال."
     },
     {
       "id": "signature-breakfast",
@@ -107,7 +136,10 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": ""
+      "img": "",
+      "title_ar": "إفطار ساي تشيز المميز",
+      "label_ar": "فطار",
+      "desc_ar": "بيض مطبوخ بالزبدة، تركي مدخن، بارميزان وصوص شيدر ساخن مع توست."
     }
   ]
 }
