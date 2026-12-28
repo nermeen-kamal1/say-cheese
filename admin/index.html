@@ -11,7 +11,7 @@
   <link rel="icon" href="../favicon.png">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Cairo:wght@600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=202612240100">
+  <link rel="stylesheet" href="../styles.css?v=202612290100">
   <link rel="stylesheet" href="admin.css?v=202612240100">
 </head>
 <body class="admin">
@@ -72,6 +72,7 @@
       <label>Name <input name="title" required maxlength="80"></label>
       <label>Description <textarea name="desc" rows="3" maxlength="300"></textarea></label>
       <label>Price in EGP <input name="price" type="number" min="0" step="any" inputmode="decimal"></label>
+      <label>Old price, shown crossed out (optional) <input name="was" type="number" min="0" step="any" inputmode="decimal"></label>
       <label class="check"><input name="from" type="checkbox"> Show as “from” this price</label>
       <label>Small label (optional) <input name="label" maxlength="30" placeholder="Weekend only"></label>
       <div class="photo-row">
@@ -103,7 +104,7 @@
   </dialog>
 
   <input id="file" type="file" accept="image/*" hidden>
-  <script src="../menu-data.js?v=202612260930"></script>
-  <script src="admin.js?v=202612240100"></script>
+  <script src="../menu-data.js?v=202612290100"></script>
+  <script src="admin.js?v=202612290100"></script>
 </body>
 </html>

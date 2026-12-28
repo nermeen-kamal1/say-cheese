@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Cairo:wght@600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=202612240100">
+  <link rel="stylesheet" href="styles.css?v=202612290100">
 </head>
 <body>
 
@@ -60,6 +60,7 @@
           <a class="btn btn--ghost" href="https://wa.me/201043466057" target="_blank" rel="noopener">
             <svg><use href="#i-whatsapp"/></svg> Order on WhatsApp
           </a>
+          <a class="btn btn--dark" id="offers-link" href="#offers" hidden>🎄 Christmas offers</a>
         </div>
 
         <figure class="hero__art reveal">
@@ -78,6 +79,20 @@
       <a class="quick__item reveal" href="https://www.google.com/maps/dir/?api=1&amp;destination=Say%20Cheese%20Al%20Obour%2C%206FJ4%2BPC2%2C%20Obour%2C%20Egypt" target="_blank" rel="noopener"><span><svg><use href="#i-nav"/></svg></span>Directions</a>
       <a class="quick__item reveal" href="https://share.google/DZAgUDoqf73IMD55N" target="_blank" rel="noopener"><span><svg><use href="#i-star"/></svg></span>Reviews</a>
     </nav>
+
+    <!-- OFFERS (Christmas look: remove the "xmas" class, .lights and the 🎄 texts after the season) -->
+    <section class="section xmas" id="offers" hidden>
+      <svg class="lights" aria-hidden="true"><defs>
+        <pattern id="xl1" width="160" height="52" patternUnits="userSpaceOnUse"><path d="M0 4Q80 40 160 4" fill="none" stroke="#6B5320" stroke-width="2"/><path d="M25 14h6v4h-6z" fill="#6B5320"/><path d="M28 18c6 5 5 14 0 16c-5-2-6-11 0-16z" fill="#FFC20E"/><path d="M105 20h6v4h-6z" fill="#6B5320"/><path d="M108 24c6 5 5 14 0 16c-5-2-6-11 0-16z" fill="#FFC20E"/></pattern>
+        <pattern id="xl2" width="160" height="52" patternUnits="userSpaceOnUse"><path d="M63 21h6v4h-6z" fill="#6B5320"/><path d="M66 25c6 5 5 14 0 16c-5-2-6-11 0-16z" fill="#FFF3C4"/><path d="M137 10h6v4h-6z" fill="#6B5320"/><path d="M140 14c6 5 5 14 0 16c-5-2-6-11 0-16z" fill="#FFF3C4"/></pattern></defs>
+        <rect width="100%" height="52" fill="url(#xl1)"/><rect width="100%" height="52" fill="url(#xl2)"/></svg>
+      <div class="section__head">
+        <p class="eyebrow">Say Cheese Christmas 🎄</p>
+        <h2>Christmas <em>offers</em></h2>
+        <p class="xmas__ar" lang="ar" dir="rtl">اختار عرضك واستمتع بأحلى تشكيلة من الباستا والبرجر والطواجن بالجبنة السايحة</p>
+      </div>
+      <div class="offers" id="offers-list"></div>
+    </section>
 
     <!-- SIGNATURE DISHES -->
     <section class="section" id="signatures">
@@ -123,15 +138,6 @@
         <p class="band__big">all in one place.</p>
         <a class="btn btn--primary" href="menu/">Explore the menu</a>
       </div>
-    </section>
-
-    <!-- OFFERS -->
-    <section class="section" id="offers" hidden>
-      <div class="section__head reveal">
-        <p class="eyebrow">Share the cheese</p>
-        <h2>Specials &amp; combos</h2>
-      </div>
-      <div class="offers" id="offers-list"></div>
     </section>
 
     <!-- LOCATION -->
@@ -184,6 +190,6 @@
     <a class="dock__icon" href="https://www.google.com/maps/dir/?api=1&amp;destination=Say%20Cheese%20Al%20Obour%2C%206FJ4%2BPC2%2C%20Obour%2C%20Egypt" target="_blank" rel="noopener" aria-label="Directions"><svg><use href="#i-nav"/></svg></a>
   </div>
 
-  <script src="script.js?v=202612240100" defer></script>
+  <script src="script.js?v=202612290100" defer></script>
 </body>
 </html>

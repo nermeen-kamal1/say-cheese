@@ -27,7 +27,7 @@ window.SC_MENU = [
       { id: "sausage-beef", en: "Sausage & Beef Burger", ar: "سوسيدج برجر (برجر بالسجق)", price: 190, img: "u:1625683257212-116d74981941",
         desc: "Beef burger covered with smoked sausage, smoky sauce and American cheddar.", ing: ["Beef patty", "Smoked sausage", "Smoky sauce", "American cheddar"] },
       { id: "friends-combo", en: "Friends Feast Combo", ar: "عرض الأصدقاء", price: 530, img: "u:1767065626922-c3928cabbe27", tags: ["share"],
-        desc: "2 beef burgers with buffalo sauce + 2 country chicken sandwiches with smoky sauce, and crispy seasoned fries.", ing: ["2 beef burgers", "2 country chicken sandwiches", "Fries"], noInc: true },
+        desc: "2 beef burgers with buffalo sauce + 2 country chicken sandwiches with smoky sauce, crispy seasoned fries and 4 soft drinks.", ing: ["2 beef burgers", "2 country chicken sandwiches", "Fries", "4 soft drinks"], noInc: true },
     ],
   },
   {

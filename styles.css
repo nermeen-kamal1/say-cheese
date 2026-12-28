@@ -11,8 +11,8 @@
   --white: #FFFDF7;
   --radius: 22px;
   --shadow: 0 1px 0 rgba(30, 22, 6, .06), 0 12px 30px -12px rgba(120, 80, 0, .35);
-  --display: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
-  --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Bricolage Grotesque", "DM Sans", "Cairo", system-ui, sans-serif;
+  --body: "DM Sans", "Cairo", system-ui, -apple-system, "Segoe UI", sans-serif;
   --ar: "Cairo", "DM Sans", sans-serif;
 }
 
@@ -27,6 +27,7 @@ body {
   padding-bottom: calc(84px + env(safe-area-inset-bottom));
   overflow-x: hidden;
 }
+[hidden] { display: none !important; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 svg { width: 1.25em; height: 1.25em; flex: none; }
@@ -220,7 +221,8 @@ em { font-style: normal; color: var(--cheese-deep); }
 }
 .offer__img { width: calc(100% + 40px); max-width: none; margin: -20px -20px 8px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; }
 .offer h3 { font-size: 1.4rem; }
-.offer p { margin: 0; color: var(--ink-soft); }
+.offer p { margin: 0; color: var(--ink-soft); white-space: pre-line; }
+.offer s { margin-inline-start: 6px; font-size: .75em; font-weight: 600; opacity: .7; }
 .offer--feature {
   background:
     radial-gradient(60% 80% at 100% 0%, rgba(255, 255, 255, .55), transparent 60%),
@@ -311,6 +313,37 @@ em { font-style: normal; color: var(--cheese-deep); }
   .visit__btns { grid-template-columns: auto; justify-content: start; }
   .social { grid-template-columns: repeat(4, 1fr); }
 }
+
+/* Christmas offers: black night, gold lights, falling snow */
+.xmas { scroll-margin-top: 62px; position: relative; isolation: isolate; overflow: hidden; margin-top: 32px; padding: 72px 16px 36px; background: #0E0C09; color: var(--white); }
+.xmas::before { /* one 180px tile of snow, moved by exactly one tile so the loop has no jump */
+  content: ""; position: absolute; inset: -180px 0 0; z-index: -1; opacity: .55;
+  background:
+    radial-gradient(circle at 20px 30px, #fff 2px, transparent 3px), radial-gradient(circle at 95px 80px, #fff 1.5px, transparent 2.5px),
+    radial-gradient(circle at 150px 20px, #fff 1px, transparent 2px), radial-gradient(circle at 60px 140px, #fff 2.5px, transparent 3.5px), radial-gradient(circle at 135px 155px, #fff 1.5px, transparent 2.5px);
+  background-size: 180px 180px;
+  animation: snow 14s linear infinite;
+}
+@keyframes snow { to { transform: translateY(180px); } }
+.lights { position: absolute; top: 0; left: 0; width: 100%; height: 52px; }
+.lights rect { animation: twinkle 2.4s ease-in-out infinite alternate; }
+.lights rect + rect { animation-delay: -2.4s; }
+@keyframes twinkle { from { opacity: 1; } to { opacity: .55; } }
+.xmas .eyebrow, .xmas em { color: var(--cheese); }
+.xmas__ar { margin: 0; font-weight: 600; opacity: .85; }
+.xmas .offers { gap: 26px 14px; }
+.xmas h3 { letter-spacing: 0; }
+.xmas .offer::before { /* snow resting on the card */
+  content: ""; position: absolute; top: -9px; left: 10px; right: 10px; height: 24px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='24'%3E%3Cpath d='M0 9Q20 1 45 5T95 3T150 9V14C142 14 142 20 134 20S124 15 114 15S102 23 92 23S80 14 68 14S58 19 48 19S36 13 26 13S14 17 8 16Q3 15 0 14Z' fill='%23fff'/%3E%3C/svg%3E") repeat-x;
+  border-radius: 12px;
+}
+.xmas .offer:not(.offer--feature) { background: #1C1812; box-shadow: inset 0 0 0 1px rgba(255, 194, 14, .35); }
+.xmas .offer:not(.offer--feature) :is(p, small) { color: #E9DFC8; }
+.xmas .offer:not(.offer--feature) .price { color: var(--cheese); }
+.xmas .offer:not(.offer--feature) .btn { background: var(--cheese); color: var(--ink); }
+.xmas .btn:focus-visible { outline-color: var(--white); }
+@media (min-width: 720px) { .xmas { border-radius: 32px; padding: 80px 32px 40px; } }
 
 @media (prefers-reduced-motion: reduce) {
   .d { animation: none !important; }

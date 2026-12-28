@@ -44,11 +44,11 @@
       return '<article class="offer' + (o.highlight ? ' offer--feature' : '') + '">' +
         (o.img ? '<img class="offer__img" loading="lazy" alt="" src="' + esc(o.img) + '">' : '') +
         (o.label ? '<span class="tag' + (o.highlight ? '' : ' tag--soft') + '">' + esc(o.label) + '</span>' : '') +
-        '<h3>' + esc(o.title) + '</h3>' + (o.desc ? '<p>' + esc(o.desc) + '</p>' : '') +
+        '<h3 dir="auto">' + esc(o.title) + '</h3>' + (o.desc ? '<p dir="auto">' + esc(o.desc) + '</p>' : '') +
         '<div class="offer__foot">' +
-        (o.price ? '<span class="price' + (o.highlight ? ' price--big' : '') + '">' + (o.from ? 'from ' : '') + esc(o.price) + ' <small>EGP</small></span>' : '<span></span>') +
+        (o.price ? '<span class="price' + (o.highlight ? ' price--big' : '') + '">' + (o.from ? 'from ' : '') + esc(o.price) + ' <small>EGP</small>' + (o.was > o.price ? ' <s aria-label="instead of ' + esc(o.was) + '">' + esc(o.was) + '</s>' : '') + '</span>' : '<span></span>') +
         '<a class="btn btn--dark btn--sm" href="' + esc(href) + '" target="_blank" rel="noopener">Order</a></div></article>';
     }).join('');
-    document.getElementById('offers').hidden = !offers.length;
+    document.getElementById('offers').hidden = document.getElementById('offers-link').hidden = !offers.length;
   }).catch(function () {});
 })();

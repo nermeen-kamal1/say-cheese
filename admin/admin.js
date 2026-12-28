@@ -202,7 +202,7 @@
     editing = o;
     $('#offer-heading').textContent = o ? 'Edit offer' : 'New offer';
     o = o || { visible: true };
-    ['title', 'desc', 'price', 'label'].forEach(function (k) { form.elements[k].value = o[k] || ''; });
+    ['title', 'desc', 'price', 'was', 'label'].forEach(function (k) { form.elements[k].value = o[k] || ''; });
     form.elements.from.checked = !!o.from;
     form.elements.highlight.checked = !!o.highlight;
     form.elements.visible.checked = o.visible !== false;
@@ -219,7 +219,7 @@
     var o = {
       id: editing ? editing.id : 'offer-' + Date.now().toString(36),
       title: title, label: f.label.value.trim(), desc: f.desc.value.trim(),
-      price: Number(f.price.value) || 0, from: f.from.checked, highlight: f.highlight.checked, visible: f.visible.checked, img: offerImg
+      price: Number(f.price.value) || 0, was: Number(f.was.value) || 0, from: f.from.checked, highlight: f.highlight.checked, visible: f.visible.checked, img: offerImg
     };
     if (editing) draft.offers = draft.offers.map(function (x) { return x.id === o.id ? o : x; });
     else draft.offers.unshift(o);
