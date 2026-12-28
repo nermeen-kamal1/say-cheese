@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28T22:29:07.000Z",
+  "updated": "2026-12-28T22:42:48.000Z",
   "photos": {
     "caramelized-onion": "img/uploads/caramelized-onion-1224.jpg",
-    "melted-burger": "img/uploads/melted-burger-1224.jpg",
+    "melted-burger": "img/uploads/melted-burger-1229.jpg",
     "country-chicken": "img/uploads/country-chicken-1224.jpg",
     "buffalo-smoky": "img/uploads/buffalo-smoky-1224.jpg",
     "negresco": "img/uploads/negresco-1224.jpg",
@@ -25,7 +25,7 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/alfredo-1226.jpg"
+      "img": "img/uploads/offer-1-1229.jpg"
     },
     {
       "id": "xmas-2",
@@ -37,7 +37,7 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/grilled-chicken-skillet-1224.jpg"
+      "img": "img/uploads/offer-2-1229.jpg"
     },
     {
       "id": "xmas-3",
@@ -49,7 +49,7 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/melted-burger-1224.jpg"
+      "img": "img/uploads/offer-3-1229.jpg"
     },
     {
       "id": "xmas-4",
@@ -61,7 +61,7 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/caramelized-onion-1224.jpg"
+      "img": "img/uploads/offer-4-1229.jpg"
     },
     {
       "id": "friends-feast",
@@ -73,7 +73,7 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/country-chicken-1224.jpg"
+      "img": "img/uploads/offer-5-1229.jpg"
     },
     {
       "id": "xmas-couples",
@@ -85,7 +85,7 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/chicken-mac-1226.jpg"
+      "img": "img/uploads/offer-couples-1229.jpg"
     },
     {
       "id": "kids-meals",
