@@ -43,7 +43,7 @@
       var href = 'https://wa.me/201043466057?text=' + encodeURIComponent("Hi Say Cheese! I'd like to order: " + o.title + '.');
       return '<article class="offer' + (o.highlight ? ' offer--feature' : '') + '">' +
         (o.img ? '<img class="offer__img" loading="lazy" alt="" src="' + esc(o.img) + '">' : '') +
-        (o.label ? '<span class="tag' + (o.highlight ? '' : ' tag--soft') + '">' + esc(o.label) + '</span>' : '') +
+        (o.label ? '<span dir="auto" class="tag' + (o.highlight ? '' : ' tag--soft') + '">' + esc(o.label) + '</span>' : '') +
         '<h3 dir="auto">' + esc(o.title) + '</h3>' + (o.desc ? '<p dir="auto">' + esc(o.desc) + '</p>' : '') +
         '<div class="offer__foot">' +
         (o.price ? '<span class="price' + (o.highlight ? ' price--big' : '') + '">' + (o.from ? 'from ' : '') + esc(o.price) + ' <small>EGP</small>' + (o.was > o.price ? ' <s aria-label="instead of ' + esc(o.was) + '">' + esc(o.was) + '</s>' : '') + '</span>' : '<span></span>') +
