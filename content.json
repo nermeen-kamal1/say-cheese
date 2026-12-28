@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:54:45.000Z",
+  "updated": "2026-12-28T23:22:43.000Z",
   "photos": {
     "caramelized-onion": "img/uploads/caramelized-onion-1224.jpg",
     "melted-burger": "img/uploads/melted-burger-1229b.jpg",
@@ -27,11 +27,11 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/offer-1-en-1229b.jpg",
+      "img": "img/uploads/offer-1-en-1230.jpg",
       "title_ar": "🍝 العرض الأول",
       "desc_ar": "2 باستا ألفريدو\n2 باستا ناشفيل\n1 طاسة سجق",
       "label_ar": "⏳ عرض لفترة محدودة",
-      "img_ar": "img/uploads/offer-1-ar-1229b.jpg"
+      "img_ar": "img/uploads/offer-1-ar-1230.jpg"
     },
     {
       "id": "xmas-2",
@@ -43,11 +43,11 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/offer-2-en-1229b.jpg",
+      "img": "img/uploads/offer-2-en-1230.jpg",
       "title_ar": "🍝 العرض الثاني",
       "desc_ar": "2 باستا ألفريدو\n1 طاسة سجق\n1 جريل تشيكن",
       "label_ar": "⏳ عرض لفترة محدودة",
-      "img_ar": "img/uploads/offer-2-ar-1229b.jpg"
+      "img_ar": "img/uploads/offer-2-ar-1230.jpg"
     },
     {
       "id": "xmas-3",
@@ -59,11 +59,11 @@
       "from": false,
       "highlight": false,
       "visible": true,
-      "img": "img/uploads/offer-3-en-1229b.jpg",
+      "img": "img/uploads/offer-3-en-1230.jpg",
       "title_ar": "🍔 العرض الثالث",
       "desc_ar": "1 ساي تشيز برجر\n1 براون مشروم برجر\n1 كراملايز برجر\n1 طاسة سجق",
       "label_ar": "⏳ عرض لفترة محدودة",
-      "img_ar": "img/uploads/offer-3-ar-1229b.jpg"
+      "img_ar": "img/uploads/offer-3-ar-1230.jpg"
     },
     {
       "id": "xmas-4",
