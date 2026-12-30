@@ -90,6 +90,19 @@ window.SC_MENU = [
     ],
   },
   {
+    id: "fries-sandwiches", en: "Cheesy Fries Sandwiches", ar: "ساندوتشات البطاطس بالجبنة",
+    note: "Fries and melted cheese inside the sandwich.",
+    note_ar: "البطاطس والجبنة السايحة جوه الساندوتش.",
+    items: [
+      { id: "fries-crispy", en: "Crispy Chicken Fries Sandwich with Cheese", ar: "ساندوتش بطاطس كريسبي تشيكن بالجبنة", price: 99, img: "img/uploads/fries-crispy-1230.jpg",
+        desc: "Fries and crispy chicken covered in melted cheese.", desc_ar: "بطاطس وكريسبي تشيكن متغطيين بالجبنة السايحة.", ing: ["Fries", "Crispy chicken", "Melted cheese"] },
+      { id: "fries-beef", en: "Beef Fries Sandwich with Cheese", ar: "ساندوتش بطاطس بيف بالجبنة", price: 99, img: "img/uploads/fries-beef-1230.jpg",
+        desc: "Fries and beef covered in melted cheese.", desc_ar: "بطاطس وبيف متغطيين بالجبنة السايحة.", ing: ["Fries", "Beef", "Melted cheese"] },
+      { id: "fries-sausage", en: "Sausage Fries Sandwich with Cheese", ar: "ساندوتش بطاطس سجق بالجبنة", price: 99, img: "img/uploads/fries-sausage-1230.jpg",
+        desc: "Fries and sausage covered in melted cheese.", desc_ar: "بطاطس وسجق متغطيين بالجبنة السايحة.", ing: ["Fries", "Sausage", "Melted cheese"] },
+    ],
+  },
+  {
     id: "cold-sandwiches", en: "Cold Sandwiches", ar: "الساندوتشات الباردة",
     note: "All sandwiches come with a fresh salad: lettuce, arugula, olives, tomato, cucumber, za'atar & olive oil.",
     note_ar: "كل الساندوتشات معاها سلطة طازة: خس، جرجير، زيتون، طماطم، خيار، زعتر وزيت زيتون.",
@@ -210,6 +223,8 @@ window.SC_ING_AR = {
   "2 beef burgers": "2 برجر بقري",
   "2 country chicken sandwiches": "2 ساندوتش تشيكن كانتري",
   "Fries": "بطاطس",
+  "Beef": "بيف",
+  "Melted cheese": "جبنة سايحة",
   "4 soft drinks": "4 مشروبات غازية",
   "Sausage": "سجق",
   "Cheddar sauce": "صوص شيدر",

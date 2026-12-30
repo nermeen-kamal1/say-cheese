@@ -114,6 +114,22 @@
       "img_ar": "img/uploads/offer-couples-ar-1231.jpg"
     },
     {
+      "id": "saver",
+      "title": "💰 Saver Offer",
+      "label": "Save 31 EGP",
+      "desc": "1 Crispy Chicken Fries Sandwich with Cheese\n1 Beef Fries Sandwich with Cheese\n1 Sausage Fries Sandwich with Cheese",
+      "title_ar": "💰 عرض التوفير",
+      "label_ar": "وفّر 31 جنيه",
+      "desc_ar": "1 ساندوتش بطاطس كريسبي تشيكن بالجبنة\n1 ساندوتش بطاطس بيف بالجبنة\n1 ساندوتش بطاطس سجق بالجبنة",
+      "price": 249,
+      "was": 280,
+      "from": false,
+      "highlight": false,
+      "visible": true,
+      "img": "img/uploads/offer-saver-en-1230.jpg",
+      "img_ar": "img/uploads/offer-saver-ar-1230.jpg"
+    },
+    {
       "id": "kids-meals",
       "title": "Kids Meals",
       "label": "Kids",
